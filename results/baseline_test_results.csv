@@ -1,0 +1,2 @@
+method,partition,feature_count,parameter_count,accuracy,precision,recall,macro_f1,test_loss,training_time_seconds,total_time_seconds,test_time_seconds,epochs,best_epoch,global_rounds,num_clients,communication_bytes,true_negative,false_positive,false_negative,true_positive
+Centralized Baseline,centralized,36,15138,0.9999874319755677,0.999980732177264,0.999990674773397,0.999985703246222,0.0002875306653899584,191.68342409981412,211.84487939998507,0.949886699905619,20,5,0,0,0,25949,0,1,53617
