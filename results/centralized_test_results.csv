@@ -1,0 +1,2 @@
+method,accuracy,precision,recall,macro_f1,test_loss,training_time_seconds,total_time_seconds,test_time_seconds,epochs,best_epoch,true_negative,false_positive,false_negative,true_positive,communication_bytes
+Centralized,0.9999874417611674,0.999980732177264,0.9999906855439642,0.9999857086316061,0.004989139296807909,212.020269599976,232.25945470004808,1.0284118000417948,20,1,25949,0,1,53679,0
